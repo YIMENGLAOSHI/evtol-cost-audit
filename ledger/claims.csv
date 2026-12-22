@@ -1,0 +1,9 @@
+﻿id,vendor,claim,metric,value,as_of,evidence,source,scope_declared,notes
+V-01,亿航,EH216-S 获中国民航局适航证,regulatory,获批,2024,E2,公开适航公告,NMPA/CAAC 型号合格证,状态主张
+V-02,亿航,EH216-S 最大航程 30 km、130 km/h、25 min 续航,spec,30,2026,E1,ehang.com 规格页,载客 2 人；标准工况未声明,本仓模型标定基准
+V-03,亿航,2025 Q4 交付 66 台、2026 Q1 交付 4 台,delivery,70,2026-04,E2,亿航 2026 Q1 Unaudited,季度交付口径,累计 70（Q4+Q1）
+V-04,亿航,琼州海峡 22 km 跨海飞行 18 min,flight,22,2025-12,E2,亿航官方,单次飞行实测,已飞行主张
+V-05,行业,eVTOL 2030 运营成本 < 直升机 1/10,cost_ratio,0.10,,E0,厂商各自声称（无统一基准）,未声明,brief 明示未找到独立对比 -> 排除；本仓 J3 复算
+V-06,Joby,S4 获 FAA Part 135 运营认证,regulatory,,,E0,认证中（未找到获证记录）,,未获证 -> 排除
+V-07,时的科技,E20 5 座 200 km 航程,spec,200,,E1,公司公开材料,载客 5 人；工况未声明,缺 as_of
+V-08,合成对照,合成交付主张（负对照用）,delivery,100,2026-06,E2,合成数据（测试用）,季度交付口径,单一时点无 STALE
