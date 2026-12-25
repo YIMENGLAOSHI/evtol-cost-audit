@@ -1,5 +1,9 @@
 # evtol-cost-audit — eVTOL 统一 payload-range 与运营成本审计（garden-feasibility 14 号执行线）
 
+> [!NOTE]
+> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-24 · 提交历史见 [commits](https://github.com/YIMENGLAOSHI/evtol-cost-audit/commits/main) · **research-os 方法与执行线**
+> 🏠 [账户主页](https://github.com/YIMENGLAOSHI) ｜ 🗂 [全目录 garden-index](https://github.com/YIMENGLAOSHI/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/YIMENGLAOSHI/garden-registry)
+
 开源 Breguet 电推进航程模型 + 运营成本模型，「2030 成本 < 直升机 1/10」复算。
 零第三方依赖（Python 3.8+），判据冻结于代码。
 
