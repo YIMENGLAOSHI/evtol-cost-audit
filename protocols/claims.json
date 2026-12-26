@@ -1,6 +1,44 @@
 {
   "repo": "evtol-cost-audit",
-  "protocols_version": "v0.2.0",
-  "note": "对外宣称的量化结论逐条登记；pass@k/pass^k/CI 见 EVAL-005，multiplicity/power/I2/leak 见 STAT-006。空数组表示本仓当前无量化对外结论。",
-  "claims": []
+  "protocols_version": "v0.4.2",
+  "note": "全部取自 docs/RESULTS.md（2026-12-22）。$600/h 为假设基准、f_mission=0.5 为标定系数，引用时必须同附。",
+  "claims": [
+    {
+      "id": "eh216-cost-ratio-032",
+      "kind": "quant_claim",
+      "evidence": "docs/RESULTS.md",
+      "source_date": "2026-12-22",
+      "value": 0.32,
+      "unit": "倍数",
+      "reconciled": true,
+      "derivation": "EH216 级 $192/h ÷ 直升机 $600/h = 0.32，距判据 0.10 差 3.2 倍（第 17 行）",
+      "can_be_quoted": true,
+      "quote_scope": "结论是证伪「2030 成本 < 直升机 1/10」；引用须同附 $600/h 为假设基准与 f_mission=0.5 标定系数"
+    },
+    {
+      "id": "eh216-fixed-cost-170",
+      "kind": "quant_claim",
+      "evidence": "docs/RESULTS.md",
+      "source_date": "2026-12-22",
+      "value": 170,
+      "unit": "USD/h",
+      "reconciled": true,
+      "derivation": "固定项 $170/h（机组+起降 120、维护 50），电费+电池折旧仅 $22/h；达 1/10 需固定项 ≤$38/h",
+      "can_be_quoted": true,
+      "quote_scope": "须同时给出 $22/h 与 $170/h 的拆分，否则会把瓶颈错读成电耗"
+    },
+    {
+      "id": "payload-range-140kg-32km",
+      "kind": "quant_claim",
+      "evidence": "docs/RESULTS.md",
+      "source_date": "2026-12-22",
+      "value": 32.0,
+      "unit": "km",
+      "reconciled": true,
+      "derivation": "满载 140 kg → 32.0 km、零载荷 41.3 km，与公开规格 30 km 同量级（J1 行）",
+      "can_be_quoted": true,
+      "quote_scope": "模型计算值，非实测；f_mission=0.5 为标定系数【假设】"
+    }
+  ],
+  "unregistered_note": "「Joby Part 135 获证」为 E0 排除项，不登记也不得引用。"
 }
